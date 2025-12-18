@@ -1,0 +1,36 @@
+[
+  {
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        568320,
+        568320,
+        568320,
+        550828,
+        403646,
+        20291
+      ],
+      "dropoffs": [
+        0,
+        0,
+        17492,
+        147182,
+        383355
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        3.1,
+        26.7,
+        95.0
+      ]
+    }
+  }
+]

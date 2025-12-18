@@ -1,0 +1,64 @@
+import pandas as pd
+import json
+from sentence_transformers import SentenceTransformer, util
+from tqdm import tqdm
+
+# --- Config ---
+INPUT_FILE = r"E:\PE\BackendIntelligent_Dashboard\training\lora_sql_sqlite_v7_train.json"   # path to your dataset
+OUTPUT_FILE = "nl_sql_similarity_report.csv"  # output report
+SIMILARITY_THRESHOLD = 0.75                   # lower = more tolerant, higher = stricter
+
+# --- Load model (lightweight and fast) ---
+print("Loading embedding model...")
+model = SentenceTransformer("all-MiniLM-L6-v2")
+
+# --- Load dataset (JSON format) ---
+print("Loading JSON dataset...")
+with open(INPUT_FILE, "r", encoding="utf-8") as f:
+    data = json.load(f)
+
+# Convert to DataFrame
+df = pd.DataFrame(data)
+
+# --- Sanity check for required columns ---
+assert "instruction" in df.columns, "❌ Column 'instruction' not found in data"
+assert "output" in df.columns, "❌ Column 'output' not found in data"
+
+print(f"✅ Loaded {len(df)} training examples")
+
+# --- Compute embeddings ---
+print("Computing embeddings and similarities...")
+scores = []
+for idx, row in tqdm(df.iterrows(), total=len(df)):
+    nl = str(row["instruction"])
+    sql = str(row["output"])
+
+    # Make SQL easier to compare by replacing some symbols with descriptive words
+    sql_simplified = sql.replace("SELECT", "get").replace("FROM", "from table").replace("WHERE", "where condition")
+
+    nl_emb = model.encode(nl, convert_to_tensor=True)
+    sql_emb = model.encode(sql_simplified, convert_to_tensor=True)
+
+    similarity = util.cos_sim(nl_emb, sql_emb).item()
+    scores.append(similarity)
+
+df["similarity"] = scores
+df["is_likely_correct"] = df["similarity"] >= SIMILARITY_THRESHOLD
+
+# --- Summary ---
+print("\n✅ Similarity check complete!")
+print(f"Total pairs checked: {len(df)}")
+print(f"Likely correct pairs: {(df['is_likely_correct'].sum())} / {len(df)}")
+print(f"Flagged for review: {len(df) - df['is_likely_correct'].sum()}")
+
+# --- Save results ---
+df.to_csv(OUTPUT_FILE, index=False)
+print(f"📄 Detailed report saved as: {OUTPUT_FILE}")
+
+# Optional: print a few low-similarity examples
+print("\n⚠️ Example of potentially mismatched pairs:")
+low_sim_examples = df[df["is_likely_correct"] == False]
+if not low_sim_examples.empty:
+    print(low_sim_examples[["instruction", "output", "similarity"]].head(5))
+else:
+    print("🎉 No mismatched pairs found!")

@@ -1,0 +1,25 @@
+# Requirements for Text-to-SQL Model Training
+
+# Core ML libraries
+torch>=1.9.0
+transformers>=4.20.0
+datasets>=2.0.0
+
+# Data processing
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Training utilities
+scikit-learn>=1.0.0
+tqdm>=4.60.0
+
+# Optional: For advanced training
+accelerate>=0.20.0
+evaluate>=0.4.0
+
+# For logging and monitoring
+wandb>=0.15.0  # Optional: for experiment tracking
+
+# Alternative lightweight options (if you have limited resources)
+# sentence-transformers>=2.2.0  # For embedding-based approaches
+# openai>=0.27.0  # If you want to use OpenAI API for fine-tuning

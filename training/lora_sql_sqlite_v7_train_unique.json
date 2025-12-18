@@ -1,0 +1,627 @@
+[
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Show people information whose preferred language is recorded in RAJASTHAN.",
+  "output": "SELECT * FROM table1 WHERE `config_state - state_name` = 'RAJASTHAN' AND preferred_language IS NOT NULL;",
+  "index": 1
+},
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query:Show all calls made from KARNATAKA.",
+    "output": "SELECT * FROM table1 WHERE `config_state - state_name` = 'KARNATAKA';",
+    "index": 2
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Count the number of emergency calls.",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE triage = 'Emergency';",
+    "index": 3
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Patients aged over 60 who called Supervisor in UTTAR_PRADESH.",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE `patient - telemanas_id__age` > 60 AND user_id__user_role = 'Supervisor' AND config_state - state_name = 'UTTAR PRADESH';",
+    "index": 4
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Patients aged over 60 who called Counsellor in MADHYA PRADESH.",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE `patient - telemanas_id__age` > 60 AND user_id__user_role = 'Counsellor' AND `config_state - state_name` = 'MADHYA PRADESH';",
+    "index": 5
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Failed calls by district in UTTAR_PRADESH.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'Failed' AND  `config_state - state_name` = 'UTTAR PRADESH' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 6
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many Prefer Not To Say patients were in Emergency triage in WEST_BENGAL?",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE gender = 'Prefer Not To Say' AND triage = 'Emergency' AND `config_state - state_name` = 'WEST_BENGAL';",
+    "index": 7
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Count of counsellor handled Emergency calls in ODISHA .",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE user_id__user_role = 'counsellor' AND triage = 'Emergency' AND  `config_state - state_name` = 'ODISHA';",
+    "index": 8
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Failed calls by district in CHHATTISGARH.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'Failed' AND  `config_state - state_name`= 'CHHATTISGARH' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 9
+  },
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Top 10 longest calls.",
+    "output": "SELECT call_id, call_duration FROM table1 ORDER BY call_duration DESC LIMIT 10;",
+    "index": 10
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many Female patients were in Emergency triage in UTTAR_PRADESH?",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE gender = 'Female' AND triage = 'Emergency' AND ``config_state - state_name` = 'UTTAR_PRADESH' AND date(created_time) >= date('now','start of month','-6 months') AND date(created_time) < date('now','start of month');",
+    "index": 11
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Show all Supervisor calls.",
+    "output": "SELECT * FROM table1 WHERE user_id__user_role = 'Supervisor';",
+    "index": 12
+  },
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Top 5 districts by patient count in CHHATTISGARH.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'CHHATTISGARH' GROUP BY district_name ORDER BY count DESC LIMIT 5;",
+    "index": 13
+  },
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Show the top 10 longest calls with caller details.",
+  "output": "SELECT call_id, caller_number, call_duration FROM table1 ORDER BY call_duration DESC LIMIT 10;",
+  "index": 14
+},
+{
+  "instruction": "Convert the following question into a valid SQLite SQL query: Show the 10 shortest calls.",
+  "output": "SELECT call_id, call_duration FROM table1 ORDER BY call_duration ASC LIMIT 10;",
+  "index": 15
+},
+{
+  "instruction": "Convert the following question into a valid SQLite SQL query: Show the 10 shortest calls in descending order of duration.",
+  "output": "SELECT call_id, call_duration FROM table1 ORDER BY call_duration DESC LIMIT 10;",
+  "index": 16
+},
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Gender distribution in ODISHA.",
+    "output": "SELECT gender, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'ODISHA' GROUP BY gender ORDER BY gender ASC;",
+    "index": 17
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Gender distribution in RAJASTHAN.",
+    "output": "SELECT gender, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'RAJASTHAN' GROUP BY gender ORDER BY gender ASC;",
+    "index": 18
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Failed calls by district in KARNATAKA.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'Failed' AND `config_state - state_name` = 'KARNATAKA' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 19
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: connected calls by district in BIHAR.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'Connected' AND `config_state - state_name` = 'BIHAR' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 20
+  },
+    {
+    "instruction": "Convert the following question into a valid SQLite SQL query: BUSY calls by district in Madhya_Pradesh.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'BUSY' AND `config_state - state_name` = 'Madhya_Pradesh' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 21
+  },
+     {
+    "instruction": "Convert the following question into a valid SQLite SQL query: ATTEMPT_FAILED calls by district in Delhi.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'ATTEMPT_FAILED' AND `config_state - state_name` = 'Delhi' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 22
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: NO_ANSWER calls by district in GOA.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'NO_ANSWER' AND `config_state - state_name` = 'GOA' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 23
+  },
+    {
+    "instruction": "Convert the following question into a valid SQLite SQL query:CALL_HANGUP calls by district in MAHARASHTRA.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'CALL_HANGUP' AND `config_state - state_name` = 'MAHARASHTRA' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 24
+  },
+   {
+    "instruction": "Convert the following question into a valid SQLite SQL query:CALL_NOT_PICKED calls by district in GUJARAT.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'CALL_NOT_PICKED' AND `config_state - state_name` = 'GUJARAT' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 25
+  },
+   {
+    "instruction": "Convert the following question into a valid SQLite SQL query:PROVIDER_FAILURE calls by district in ASSAM.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'PROVIDER_FAILURE' AND `config_state - state_name` = 'ASSAM' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 25
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls handled by counsellor in UTTAR_PRADESH last 6 months?",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE user_id__user_role = 'Counsellor' AND date(created_time) >= date('now','start of month','-6 months') AND date(created_time) < date('now','start of month');",
+    "index": 26
+  },
+{
+  "instruction": "Convert the following question into a valid SQLite SQL query: Average call duration in seconds for MAHARASHTRA.",
+  "output": "SELECT ROUND(AVG(call_duration) / 1000.0, 2) AS average_duration_seconds FROM table1 WHERE `config_state - state_name` = 'MAHARASHTRA';",
+  "index": 27
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: How many connected calls in BIHAR last month?",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'Connected' AND `config_state - state_name` = 'BIHAR' AND date(created_time) >= date('now','start of month','-1 months') AND date(created_time) < date('now','start of month');",
+  "index": 28
+},
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many Female patients were in Emergency triage in MAHARASHTRA in last 6 months?",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE gender = 'Female' AND triage = 'Emergency' AND `config_state - state_name` = 'MAHARASHTRA' AND date(created_time) >= date('now','start of month','-6 months') AND date(created_time) < date('now','start of month');",
+    "index": 29
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Average call duration by triage.",
+    "output": "SELECT triage, ROUND(AVG(call_duration) / 1000.0, 2) AS avg_duration_seconds, COUNT(telemanasid) AS count FROM table1 GROUP BY triage ORDER BY triage ASC;",
+    "index": 30
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Unsuccessful calls in BIHAR.",
+    "output": "SELECT call_unsuccess_reason, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'BIHAR' GROUP BY call_unsuccess_reason ORDER BY call_unsuccess_reason ASC;",
+    "index": 31
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Top 5 districts by patient count in BIHAR.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'BIHAR' GROUP BY district_name ORDER BY count DESC LIMIT 5;",
+    "index": 32
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: District-wise counts in UTTAR PRADESH.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'UTTAR PRADESH' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 33
+  },
+    {
+    "instruction": "Convert the following question into a valid SQLite SQL query: District-wise counts in TELANGANA.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'TELANGANA' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 34
+  },
+   {
+    "instruction": "Convert the following question into a valid SQLite SQL query: District-wise counts in ASSAM.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'ASSAM' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 35
+  },
+     {
+    "instruction": "Convert the following question into a valid SQLite SQL query: District-wise counts in JHARKHAND.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'JHARKHAND' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 36
+  },
+
+      {
+    "instruction": "Convert the following question into a valid SQLite SQL query: District-wise counts in MANIPUR.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'MANIPUR' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 37
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Calls per campaign id.",
+    "output": "SELECT campaign_id, COUNT(call_id) AS count FROM table1 GROUP BY campaign_id ORDER BY campaign_id ASC;",
+    "index": 38
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many Transgender patients were in Emergency triage in MAHARASHTRA in last 6 months?",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE gender = 'Transgender' AND triage = 'Emergency' AND `config_state - state_name` = 'MAHARASHTRA' AND date(created_time) >= date('now','start of month','-6 months') AND date(created_time) < date('now','start of month');",
+    "index": 39
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Prank calls distribution by state.",
+    "output": "SELECT  config_state - state_name, COUNT(telemanasid) AS count FROM table1 WHERE triage = 'Prank' GROUP BY `config_state - state_name` ORDER BY `config_state - state_name` ASC;",
+    "index": 40
+  },
+ {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Prank calls distribution by district.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE triage = 'Prank' GROUP BY `district_name` ORDER BY `district_name` ASC;",
+    "index": 41
+  },
+   {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Routine calls distribution by district.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE triage = 'Routine' GROUP BY `district_name` ORDER BY `district_name` ASC;",
+    "index": 42
+  },
+{
+    "instruction": "Convert the following question into a valid SQLite SQL query: Emergency calls distribution by district.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE triage = 'Emergency' GROUP BY `district_name` ORDER BY `district_name` ASC;",
+    "index": 43
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total patients by state.",
+    "output": "SELECT config_state - state_name AS state_name,  COUNT(telemanasid) AS total_patients FROM table1 GROUP BY config_state_state_name  ORDER BY config_state_state_name ASC;",
+    "index": 44
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: District-wise counts in KARNATAKA.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'KARNATAKA' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 45
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Calls with reference ids.",
+    "output": "SELECT * FROM table1 WHERE reference_id IS NOT NULL;",
+    "index": 46
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Show all calls with status Failed.",
+    "output": "SELECT * FROM table1 WHERE callstatus = 'Failed';",
+    "index": 47
+  },
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls handled by Counsellors in UTTAR_PRADESH last 6 months?",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE user_id__user_role = 'Counsellor' AND  `config_state-state_name` = 'UTTAR PRADESH'date(created_time) >= date('now','start of month','-6 months') AND date(created_time) < date('now','start of month');",
+    "index": 48
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls handled by Counsellors in UTTAR_PRADESH last  month?",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE user_id__user_role = 'Counsellor' AND config_state_state_name = 'UTTAR_PRADESH' AND date(created_time) >= date('now','start of month','-1 month') AND date(created_time) < date('now','start of month');",
+    "index": 49
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Patients aged over 30 who called Supervisor from MAHARASHTRA.",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE `patient - telemanas_id__age` > 60 AND user_id__user_role = 'Supervisor' AND `config_state - state_name` = 'MAHARASHTRA';",
+    "index": 50
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Gender distribution in GUJARAT for the last month.",
+    "output": "SELECT gender, COUNT(telemanasid) AS count FROM table1 WHERE `config_state - state_name` = 'GUJARAT' AND date(created_time) >= date('now','start of month','-1 months') AND date(created_time) < date('now','start of month') GROUP BY gender ORDER BY gender ASC;",
+    "index": 51
+  },
+   {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Patients aged over 30 who called Senior Consultant Psychiatrist of Madhya_Pradesh.",
+    "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE `patient - telemanas_id__age` > 60 AND user_id__user_role = 'Senior Consultant Psychiatrist' AND user_id_state_name = 'Madhya_Pradesh';",
+    "index": 52
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Daily average customer talk time for last month.",
+    "output": "SELECT date(created_time) AS call_date, AVG(customer_talktime) AS daily_avg_talk_time FROM table1 WHERE date(created_time) >= date('now','start of month','-1 month') AND date(created_time) < date('now','start of month') GROUP BY date(created_time) ORDER BY call_date ASC;",
+    "index": 53
+  },
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Total calls received from Rural region in KARNATAKA.",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE `patient_telemanas_id__region` = 'Rural' AND `config_state-state_name` = 'KARNATAKA';",
+  "index": 54
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Average customer talk time of Urban region in last month.",
+  "output": "SELECT AVG(customer_talktime) AS avg_talk_time FROM table1 WHERE patient_telemanas_id__region = 'Urban' AND date(created_time) >= date('now','start of month','-1 month') AND date(created_time) < date('now','start of month');",
+  "index": 55
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Failed calls from Don’t Know region during last 6 months.",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE patient_telemanas_id__region = 'Don’t Know' AND callstatus = 'Failed' AND date(created_time) >= date('now','start of month','-6 months') AND date(created_time) < date('now','start of month');",
+  "index": 56
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: District-wise total calls from Urban region in GUJARAT.",
+  "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE patient_telemanas_id__region = 'Urban' AND `config_state - state_name` = 'GUJARAT' GROUP BY district_name ORDER BY district_name ASC;",
+  "index": 57
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Total patients updated by counsellors from Chhattisgarh.",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE user_id__statename = 'Chhattisgarh' AND patient_telemanas_id__updated_by IS NOT NULL;",
+  "index": 58
+},
+
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: How many patient Telemanas IDs were updated by counsellors from Maharashtra during last month?",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE user_id__statename = 'Maharashtra' AND patient_telemanas_id__updated_by IS NOT NULL AND date(created_time) >= date('now','start of month','-1 month') AND date(created_time) < date('now','start of month');",
+  "index": 59
+},
+
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: List all counsellors from Gujarat who updated any patient Telemanas ID.",
+  "output": "SELECT DISTINCT patient_telemanas_id__updated_by AS counsellor_name FROM table1 WHERE user_id__statename = 'Gujarat' AND patient_telemanas_id__updated_by IS NOT NULL;",
+  "index": 60
+},
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Dropped calls by district in RAJASTHAN.",
+    "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE callstatus = 'Dropped' AND `config_state - state_name` = 'RAJASTHAN' GROUP BY district_name ORDER BY district_name ASC;",
+    "index": 61
+  },
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Total patients updated by counsellors from Delhi in the last 6 months.",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE user_id__statename = 'Delhi' AND patient_telemanas_id__updated_by IS NOT NULL AND date(created_time) >= date('now','start of month','-6 months') AND date(created_time) < date('now','start of month');",
+  "index": 62
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Total patients aged over 60 updated by counsellors from Goa.",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE patient_telemanas_id__age > 60 AND user_id__statename = 'Goa' AND patient_telemanas_id__updated_by IS NOT NULL;",
+  "index": 63
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: How many patients below 18 years were updated by counsellors from Tamil_Nadu in the last 3 months?",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE patient_telemanas_id__age < 18 AND user_id__statename = 'Tamil_Nadu' AND patient_telemanas_id__updated_by IS NOT NULL AND date(created_time) >= date('now','start of month','-3 months') AND date(created_time) < date('now','start of month');",
+  "index": 64
+},
+{
+  "instruction": "Convert the following question into a valid SQLite SQL query: Average age of patients updated by counsellors from Rajasthan.",
+  "output": "SELECT AVG(patient_telemanas_id__age) AS average_age FROM table1 WHERE user_id__statename = 'Rajasthan' AND patient_telemanas_id__updated_by IS NOT NULL;",
+  "index": 65
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: District-wise count of patients aged between 30 and 50 from GUJARAT.",
+  "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE patient_telemanas_id__age BETWEEN 30 AND 50 AND `config_state - state_name` = 'GUJARAT' GROUP BY district_name ORDER BY district_name ASC;",
+  "index": 66
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Total patients from the city of Peddapalli.",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE patient_telemanas_id__city = 'Peddapalli';",
+  "index": 67
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: List all distinct cities of patients.",
+  "output": "SELECT DISTINCT patient_telemanas_id__city FROM table1 WHERE patient_telemanas_id__city IS NOT NULL;",
+  "index": 68
+},
+  
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: How many patients from mohlai city are above 50 years old?",
+  "output": "SELECT COUNT(telemanasid) AS count FROM table1 WHERE patient_telemanas_id__city = 'mohlai' AND patient_telemanas_id__age > 50;",
+  "index": 69
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: District-wise count of rural patients above 40 years old handled by counsellors from West_Bengal.",
+  "output": "SELECT district_name, COUNT(telemanasid) AS count FROM table1 WHERE patient_telemanas_id__region = 'Rural' AND patient_telemanas_id__age > 40 AND user_id__statename = 'West_Bengal' GROUP BY district_name ORDER BY district_name ASC;",
+  "index": 70
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Average age of rural patients from GUJARAT updated by any counsellor.",
+  "output": "SELECT AVG(patient_telemanas_id__age) AS average_age FROM table1 WHERE patient_telemanas_id__region = 'Rural' AND  `config_state - state_name` = 'GUJARAT' AND patient_telemanas_id__updated_by IS NOT NULL;",
+  "index": 71
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: City-wise count of patients below 18 years old from URBAN regions handled by counsellors from Haryana.",
+  "output": "SELECT patient_telemanas_id__city, COUNT(telemanasid) AS count FROM table1 WHERE patient_telemanas_id__age < 18 AND patient_telemanas_id__region = 'Urban' AND user_id__statename = 'Haryana' GROUP BY patient_telemanas_id__city ORDER BY patient_telemanas_id__city ASC;",
+  "index": 72
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: List all distinct counsellors who updated rural patients from sheopur city aged above 50.",
+  "output": "SELECT DISTINCT patient_telemanas_id__updated_by FROM table1 WHERE patient_telemanas_id__region = 'Rural' AND patient_telemanas_id__city = 'sheopur' AND patient_telemanas_id__age > 50 AND patient_telemanas_id__updated_by IS NOT NULL;",
+  "index": 73
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Total calls handled by each counsellor.",
+  "output": "SELECT user_id, COUNT(telemanasid) AS total_calls FROM table1 GROUP BY user_id ORDER BY total_calls DESC;",
+  "index": 74
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: State-wise number of counsellors who handled at least one call.",
+  "output": "SELECT user_id__statename, COUNT(DISTINCT user_id) AS total_counsellors FROM table1 GROUP BY user_id__statename ORDER BY user_id__statename ASC;",
+  "index": 75
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Total calls handled per campaign ID.",
+  "output": "SELECT campaign_id, COUNT(telemanasid) AS total_calls FROM table1 GROUP BY campaign_id ORDER BY campaign_id ASC;",
+  "index": 76
+},
+  {
+  "instruction": "Convert the following question into a valid SQLite SQL query: List all counsellors who handled calls for campaign ID 15.",
+  "output": "SELECT DISTINCT user_id FROM table1 WHERE campaign_id = 15;",
+  "index": 76
+},
+{
+  "instruction": "Convert the following question into a valid SQLite SQL query: Total number of unique phone numbers in the dataset.",
+  "output": "SELECT COUNT(DISTINCT phone_no) AS unique_phone_numbers FROM table1 WHERE phone_no IS NOT NULL;",
+  "index": 77
+},
+
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: List all phone numbers from MAHARASHTRA handled last month.",
+  "output": "SELECT DISTINCT phone_no FROM table1 WHERE `config_state - state_name` = 'MAHARASHTRA' AND date(created_time) >= date('now','start of month','-1 month') AND date(created_time) < date('now','start of month');",
+  "index": 78
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: District-wise count of unique phone numbers for GUJARAT.",
+  "output": "SELECT district_name, COUNT(DISTINCT phone_no) AS unique_numbers FROM table1 WHERE `config_state - state_name` = 'GUJARAT' GROUP BY district_name ORDER BY district_name ASC;",
+  "index": 79
+},
+ {
+  "instruction": "Convert the following question into a valid SQLite SQL query: Total connected calls for each phone number handled in the last 6 months.",
+  "output": "SELECT phone_no, COUNT(telemanasid) AS connected_calls FROM table1 WHERE callstatus = 'Connected' AND date(created_time) >= date('now','start of month','-6 months') AND date(created_time) < date('now','start of month') GROUP BY phone_no ORDER BY connected_calls DESC;",
+  "index": 80
+},
+
+
+
+
+
+
+
+
+
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made in total?",
+    "output": "SELECT COUNT(call_id) AS total_calls FROM table1;",
+    "index": 81
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Give the total number of calls recorded.",
+    "output": "SELECT COUNT(call_id) AS total_calls FROM table1;",
+    "index": 82
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Count all calls in the dataset.",
+    "output": "SELECT COUNT(call_id) AS total_calls FROM table1;",
+    "index": 83
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Show the total calls handled so far.",
+    "output": "SELECT COUNT(call_id) AS total_calls FROM table1;",
+    "index": 84
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: What is the total count of calls?",
+    "output": "SELECT COUNT(call_id) AS total_calls FROM table1;",
+    "index": 85
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Display the overall number of calls.",
+    "output": "SELECT COUNT(call_id) AS total_calls FROM table1;",
+    "index": 86
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Find how many calls have occurred.",
+    "output": "SELECT COUNT(call_id) AS total_calls FROM table1;",
+    "index": 87
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls have been registered?",
+    "output": "SELECT COUNT(call_id) AS total_calls FROM table1;",
+    "index": 88
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Retrieve the total calls made across all states.",
+    "output": "SELECT COUNT(call_id) AS total_calls FROM table1;",
+    "index": 89
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total number of male callers.",
+    "output": "SELECT COUNT(telemanasid) AS total_male_calls FROM table1 WHERE gender = 'Male';",
+    "index":90
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many male patients have called?",
+    "output": "SELECT COUNT(telemanasid) AS total_male_calls FROM table1 WHERE gender= 'Male';",
+    "index": 91
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Count all calls made by male patients.",
+    "output": "SELECT COUNT(telemanasid) AS total_male_calls FROM table1 WHERE gender = 'Male';",
+    "index": 92
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Give the total number of calls from males.",
+    "output": "SELECT COUNT(telemanasid) AS total_male_calls FROM table1 WHERE  gender = 'Male';",
+    "index": 93
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made by male callers?",
+    "output": "SELECT COUNT(telemanasid) AS total_male_calls FROM table1 WHERE gender = 'Male';",
+    "index": 94
+  },
+   {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made by female callers?",
+    "output": "SELECT COUNT(telemanasid) AS total_female_calls FROM table1 WHERE gender = 'Female';",
+    "index": 95
+  },
+   {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made by Prefer Not To Say callers?",
+    "output": "SELECT COUNT(telemanasid) AS total_female_calls FROM table1 WHERE gender = 'Prefer Not To Say';",
+    "index": 96
+  },
+   {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total number of Prefer Not To Say callers.",
+    "output": "SELECT COUNT(telemanasid) AS total_calls FROM table1 WHERE gender = 'Prefer Not To Say';",
+    "index":97
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many Prefer Not To Say patients have called?",
+    "output": "SELECT COUNT(telemanasid) AS total_calls FROM table1 WHERE gender= 'Prefer Not To Say';",
+    "index": 98
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Count all calls made by Prefer Not To Say patients.",
+    "output": "SELECT COUNT(telemanasid) AS total_calls FROM table1 WHERE gender = 'Prefer Not To Say';",
+    "index": 99
+  },
+   {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Count all calls made by Transgender patients.",
+    "output": "SELECT COUNT(telemanasid) AS total_calls FROM table1 WHERE gender = 'Transgender';",
+    "index": 99
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total calls received today.",
+    "output": "SELECT COUNT(call_id) AS total_calls_today FROM table1 WHERE date(call_start_time) = date('now');",
+    "index": 100
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were received today?",
+    "output": "SELECT COUNT(call_id) AS total_calls_today FROM table1 WHERE date(call_start_time) = date('now');",
+    "index": 101
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Show total calls received yesterday.",
+    "output": "SELECT COUNT(call_id) AS total_calls_yesterday FROM table1 WHERE date(call_start_time) = date('now','-1 day');",
+    "index": 102
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made yesterday?",
+    "output": "SELECT COUNT(call_id) AS total_calls_yesterday FROM table1 WHERE date(call_start_time) = date('now','-1 day');",
+    "index": 103
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total calls received this week.",
+    "output": "SELECT COUNT(call_id) AS total_calls_this_week FROM table1 WHERE date(call_start_time) >= date('now','weekday 0','-6 days') AND date(call_start_time) <= date('now');",
+    "index": 104
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made this week?",
+    "output": "SELECT COUNT(call_id) AS total_calls_this_week FROM table1 WHERE date(call_start_time) >= date('now','weekday 0','-6 days') AND date(call_start_time) <= date('now');",
+    "index": 105
+  },
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total calls received last week.",
+    "output": "SELECT COUNT(call_id) AS total_calls_last_week FROM table1 WHERE date(call_start_time) >= date('now','weekday 0','-13 days') AND date(call_start_time) < date('now','weekday 0','-6 days');",
+    "index": 106
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made last week?",
+    "output": "SELECT COUNT(call_id) AS total_calls_last_week FROM table1 WHERE date(call_start_time) >= date('now','weekday 0','-13 days') AND date(call_start_time) < date('now','weekday 0','-6 days');",
+    "index": 107
+  },
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total calls this month.",
+    "output": "SELECT COUNT(call_id) AS total_calls_this_month FROM table1 WHERE date(call_start_time) >= date('now','start of month');",
+    "index":108
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made this month?",
+    "output": "SELECT COUNT(call_id) AS total_calls_this_month FROM table1 WHERE date(call_start_time) >= date('now','start of month');",
+    "index": 109
+  },
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total calls last month.",
+    "output": "SELECT COUNT(call_id) AS total_calls_last_month FROM table1 WHERE date(call_start_time) >= date('now','start of month','-1 month') AND date(call_start_time) < date('now','start of month');",
+    "index": 110
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls did we handle last month?",
+    "output": "SELECT COUNT(call_id) AS total_calls_last_month FROM table1 WHERE date(call_start_time) >= date('now','start of month','-1 month') AND date(call_start_time) < date('now','start of month');",
+    "index": 111
+  },
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total calls in the last 6 months.",
+    "output": "SELECT COUNT(call_id) AS total_calls_last_6_months FROM table1 WHERE date(call_start_time) >= date('now','-6 months');",
+    "index": 112
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made in the past six months?",
+    "output": "SELECT COUNT(call_id) AS total_calls_last_6_months FROM table1 WHERE date(call_start_time) >= date('now','-6 months');",
+    "index": 113
+  },
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total calls this year.",
+    "output": "SELECT COUNT(call_id) AS total_calls_this_year FROM table1 WHERE date(call_start_time) >= date('now','start of year');",
+    "index": 114
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made this year?",
+    "output": "SELECT COUNT(call_id) AS total_calls_this_year FROM table1 WHERE date(call_start_time) >= date('now','start of year');",
+    "index": 115
+  },
+
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: Total calls last year.",
+    "output": "SELECT COUNT(call_id) AS total_calls_last_year FROM table1 WHERE date(call_start_time) >= date('now','start of year','-1 year') AND date(call_start_time) < date('now','start of year');",
+    "index": 116
+  },
+  {
+    "instruction": "Convert the following question into a valid SQLite SQL query: How many calls were made last year?",
+    "output": "SELECT COUNT(call_id) AS total_calls_last_year FROM table1 WHERE date(call_start_time) >= date('now','start of year','-1 year') AND date(call_start_time) < date('now','start of year');",
+    "index": 117
+  }
+]

@@ -1,0 +1,1297 @@
+[
+  {
+    "state": "Andhra_Pradesh",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        20215,
+        20215,
+        20215,
+        18613,
+        11386,
+        449
+      ],
+      "dropoffs": [
+        0,
+        0,
+        1602,
+        7227,
+        10937
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        7.9,
+        38.8,
+        96.1
+      ]
+    }
+  },
+  {
+    "state": "Telangana",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        68297,
+        68297,
+        68297,
+        66781,
+        59390,
+        17
+      ],
+      "dropoffs": [
+        0,
+        0,
+        1516,
+        7391,
+        59373
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        2.2,
+        11.1,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Karnataka",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        42739,
+        42739,
+        42739,
+        41805,
+        32275,
+        1314
+      ],
+      "dropoffs": [
+        0,
+        0,
+        934,
+        9530,
+        30961
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        2.2,
+        22.8,
+        95.9
+      ]
+    }
+  },
+  {
+    "state": "Madhya_Pradesh",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        39382,
+        39382,
+        39382,
+        38877,
+        27717,
+        389
+      ],
+      "dropoffs": [
+        0,
+        0,
+        505,
+        11160,
+        27328
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        1.3,
+        28.7,
+        98.6
+      ]
+    }
+  },
+  {
+    "state": "Kerala",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        12801,
+        12801,
+        12801,
+        11655,
+        9637,
+        26
+      ],
+      "dropoffs": [
+        0,
+        0,
+        1146,
+        2018,
+        9611
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        9.0,
+        17.3,
+        99.7
+      ]
+    }
+  },
+  {
+    "state": "Odisha",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        26124,
+        26124,
+        26124,
+        25498,
+        18109,
+        966
+      ],
+      "dropoffs": [
+        0,
+        0,
+        626,
+        7389,
+        17143
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        2.4,
+        29.0,
+        94.7
+      ]
+    }
+  },
+  {
+    "state": "Punjab",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        8993,
+        8993,
+        8993,
+        8845,
+        6697,
+        94
+      ],
+      "dropoffs": [
+        0,
+        0,
+        148,
+        2148,
+        6603
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        1.6,
+        24.3,
+        98.6
+      ]
+    }
+  },
+  {
+    "state": "Maharashtra",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        55187,
+        55187,
+        55187,
+        53692,
+        37987,
+        8246
+      ],
+      "dropoffs": [
+        0,
+        0,
+        1495,
+        15705,
+        29741
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        2.7,
+        29.3,
+        78.3
+      ]
+    }
+  },
+  {
+    "state": "Jammu_Kashmir",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        31885,
+        31885,
+        31885,
+        29713,
+        18255,
+        0
+      ],
+      "dropoffs": [
+        0,
+        0,
+        2172,
+        11458,
+        18255
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        6.8,
+        38.6,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Jharkhand",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        14284,
+        14284,
+        14284,
+        13819,
+        10985,
+        2543
+      ],
+      "dropoffs": [
+        0,
+        0,
+        465,
+        2834,
+        8442
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        3.3,
+        20.5,
+        76.9
+      ]
+    }
+  },
+  {
+    "state": "Tamil_Nadu",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        89248,
+        89248,
+        89248,
+        88281,
+        74929,
+        328
+      ],
+      "dropoffs": [
+        0,
+        0,
+        967,
+        13352,
+        74601
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        1.1,
+        15.1,
+        99.6
+      ]
+    }
+  },
+  {
+    "state": "Uttar_Pradesh",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        48727,
+        48727,
+        48727,
+        47113,
+        36007,
+        691
+      ],
+      "dropoffs": [
+        0,
+        0,
+        1614,
+        11106,
+        35316
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        3.3,
+        23.6,
+        98.1
+      ]
+    }
+  },
+  {
+    "state": "Bihar",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        7153,
+        7153,
+        7153,
+        6556,
+        4161,
+        243
+      ],
+      "dropoffs": [
+        0,
+        0,
+        597,
+        2395,
+        3918
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        8.3,
+        36.5,
+        94.2
+      ]
+    }
+  },
+  {
+    "state": "Gujarat",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        5611,
+        5611,
+        5611,
+        5372,
+        3341,
+        5
+      ],
+      "dropoffs": [
+        0,
+        0,
+        239,
+        2031,
+        3336
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        4.3,
+        37.8,
+        99.9
+      ]
+    }
+  },
+  {
+    "state": "West_Bengal",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        29352,
+        29352,
+        29352,
+        28542,
+        12993,
+        559
+      ],
+      "dropoffs": [
+        0,
+        0,
+        810,
+        15549,
+        12434
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        2.8,
+        54.5,
+        95.7
+      ]
+    }
+  },
+  {
+    "state": "Haryana",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        2552,
+        2552,
+        2552,
+        2438,
+        2099,
+        0
+      ],
+      "dropoffs": [
+        0,
+        0,
+        114,
+        339,
+        2099
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        4.5,
+        13.9,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Manipur",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        2895,
+        2895,
+        2895,
+        2624,
+        1363,
+        0
+      ],
+      "dropoffs": [
+        0,
+        0,
+        271,
+        1261,
+        1363
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        9.4,
+        48.1,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Delhi",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        4988,
+        4988,
+        4988,
+        4624,
+        3605,
+        8
+      ],
+      "dropoffs": [
+        0,
+        0,
+        364,
+        1019,
+        3597
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        7.3,
+        22.0,
+        99.8
+      ]
+    }
+  },
+  {
+    "state": "Rajasthan",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        14902,
+        14902,
+        14902,
+        14638,
+        9008,
+        2563
+      ],
+      "dropoffs": [
+        0,
+        0,
+        264,
+        5630,
+        6445
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        1.8,
+        38.5,
+        71.5
+      ]
+    }
+  },
+  {
+    "state": "Himachal_Pradesh",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        2210,
+        2210,
+        2210,
+        2150,
+        1163,
+        55
+      ],
+      "dropoffs": [
+        0,
+        0,
+        60,
+        987,
+        1108
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        2.7,
+        45.9,
+        95.3
+      ]
+    }
+  },
+  {
+    "state": "Goa",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        8755,
+        8755,
+        8755,
+        8671,
+        4907,
+        1590
+      ],
+      "dropoffs": [
+        0,
+        0,
+        84,
+        3764,
+        3317
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        1.0,
+        43.4,
+        67.6
+      ]
+    }
+  },
+  {
+    "state": "Lakshadweep",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        395,
+        395,
+        395,
+        372,
+        275,
+        0
+      ],
+      "dropoffs": [
+        0,
+        0,
+        23,
+        97,
+        275
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        5.8,
+        26.1,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Assam",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        8291,
+        8291,
+        8291,
+        8124,
+        3587,
+        1
+      ],
+      "dropoffs": [
+        0,
+        0,
+        167,
+        4537,
+        3586
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        2.0,
+        55.8,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Chhattisgarh",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        2306,
+        2306,
+        2306,
+        2063,
+        1336,
+        64
+      ],
+      "dropoffs": [
+        0,
+        0,
+        243,
+        727,
+        1272
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        10.5,
+        35.2,
+        95.2
+      ]
+    }
+  },
+  {
+    "state": "Dadra_Daman_Diu",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        4271,
+        4271,
+        4271,
+        4199,
+        3839,
+        2
+      ],
+      "dropoffs": [
+        0,
+        0,
+        72,
+        360,
+        3837
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        1.7,
+        8.6,
+        99.9
+      ]
+    }
+  },
+  {
+    "state": "Ladakh",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        1280,
+        1280,
+        1280,
+        1195,
+        378,
+        0
+      ],
+      "dropoffs": [
+        0,
+        0,
+        85,
+        817,
+        378
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        6.6,
+        68.4,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Pondicherry",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        3708,
+        3708,
+        3708,
+        3576,
+        2148,
+        115
+      ],
+      "dropoffs": [
+        0,
+        0,
+        132,
+        1428,
+        2033
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        3.6,
+        39.9,
+        94.6
+      ]
+    }
+  },
+  {
+    "state": "Chandigarh",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        2763,
+        2763,
+        2763,
+        2576,
+        1795,
+        2
+      ],
+      "dropoffs": [
+        0,
+        0,
+        187,
+        781,
+        1793
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        6.8,
+        30.3,
+        99.9
+      ]
+    }
+  },
+  {
+    "state": "Mizoram",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        1794,
+        1794,
+        1794,
+        1747,
+        1138,
+        0
+      ],
+      "dropoffs": [
+        0,
+        0,
+        47,
+        609,
+        1138
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        2.6,
+        34.9,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Meghalaya",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        747,
+        747,
+        747,
+        685,
+        84,
+        0
+      ],
+      "dropoffs": [
+        0,
+        0,
+        62,
+        601,
+        84
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        8.3,
+        87.7,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Sikkim",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        845,
+        845,
+        845,
+        818,
+        320,
+        4
+      ],
+      "dropoffs": [
+        0,
+        0,
+        27,
+        498,
+        316
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        3.2,
+        60.9,
+        98.8
+      ]
+    }
+  },
+  {
+    "state": "Arunachal_Pradesh",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        397,
+        397,
+        397,
+        341,
+        103,
+        2
+      ],
+      "dropoffs": [
+        0,
+        0,
+        56,
+        238,
+        101
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        14.1,
+        69.8,
+        98.1
+      ]
+    }
+  },
+  {
+    "state": "Uttarakhand",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        464,
+        464,
+        464,
+        383,
+        263,
+        1
+      ],
+      "dropoffs": [
+        0,
+        0,
+        81,
+        120,
+        262
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        17.5,
+        31.3,
+        99.6
+      ]
+    }
+  },
+  {
+    "state": "Andaman_Nicobar",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        1210,
+        1210,
+        1210,
+        1135,
+        446,
+        8
+      ],
+      "dropoffs": [
+        0,
+        0,
+        75,
+        689,
+        438
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        6.2,
+        60.7,
+        98.2
+      ]
+    }
+  },
+  {
+    "state": "Tripura",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        2944,
+        2944,
+        2944,
+        2739,
+        1686,
+        0
+      ],
+      "dropoffs": [
+        0,
+        0,
+        205,
+        1053,
+        1686
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        7.0,
+        38.4,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "Nagaland",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        356,
+        356,
+        356,
+        337,
+        146,
+        0
+      ],
+      "dropoffs": [
+        0,
+        0,
+        19,
+        191,
+        146
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        5.3,
+        56.7,
+        100.0
+      ]
+    }
+  },
+  {
+    "state": "AFMS",
+    "callFlow": {
+      "labels": [
+        "Received",
+        "Chose State",
+        "Chose Language",
+        "Connected Calls",
+        "Successful Calls",
+        "Gave Rating"
+      ],
+      "values": [
+        249,
+        249,
+        249,
+        231,
+        88,
+        6
+      ],
+      "dropoffs": [
+        0,
+        0,
+        18,
+        143,
+        82
+      ],
+      "dropoffPercentages": [
+        0.0,
+        0.0,
+        7.2,
+        61.9,
+        93.2
+      ]
+    }
+  }
+]
